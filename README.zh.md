@@ -1,3 +1,5 @@
+> **本仓库已迁移。**它现在在 [mcpplibs/mwrap](https://github.com/mcpplibs/mwrap/tree/main/modules/imgui) 中作为 `imgui` feature 统一维护（`import mcpplibs.mwrap.imgui;`）。本仓库和已发布的包保持原样，不再发布新版本。
+
 # imgui
 
 > Dear ImGui 的 C++23 模块封装，提供可选 app 与 docking 接口。
