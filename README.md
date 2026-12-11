@@ -1,3 +1,5 @@
+> **This repository has moved.** It is maintained in [mcpplibs/mwrap](https://github.com/mcpplibs/mwrap/tree/main/modules/imgui) as the `imgui` feature (`import mcpplibs.mwrap.imgui;`). This repository and its published packages stay as they are and get no new releases.
+
 # imgui
 
 > Dear ImGui through C++23 modules, with optional app and docking interfaces.
